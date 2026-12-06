@@ -79,3 +79,23 @@ a {
     font-weight: bold;
     color: #990000;
 }
+
+/* Students page */
+.student {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.student-photo {
+    width: 170px;
+    height: 215px;
+    object-fit: cover;
+    object-position: top;
+    flex-shrink: 0;
+    margin: 5px 25px 10px 0;
+}
+
+.student-info p {
+    margin-top: 5px;
+}
