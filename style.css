@@ -83,25 +83,26 @@ a {
 /* Students page */
 .student {
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     margin-bottom: 25px;
 }
 
 .student-photo {
     width: 170px;
-    height: 215px;
+    height: auto;
+    min-height: 215px;
     object-fit: cover;
     object-position: top;
     flex-shrink: 0;
-    margin: 5px 25px 10px 0;
+    margin: 5px 25px 0 0;
 }
 
 .student-info p {
     margin-top: 5px;
 }
 
-.student-links {
-    margin-left: 25px;
+.student-info p:last-child {
+    margin-bottom: 0;
 }
 
 .student-links img {
