@@ -99,3 +99,21 @@ a {
 .student-info p {
     margin-top: 5px;
 }
+
+.student-links {
+    margin-left: 25px;
+}
+
+.student-links img {
+    height: 20px;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+.student-links img.student-email {
+    height: 24px;
+}
+
+.student-links .link-unavailable img {
+    opacity: 0.3;
+}
